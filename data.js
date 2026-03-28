@@ -2,7 +2,7 @@ var APP_DATA = {
   "scenes": [
     {
       "id": "0-1-c-cha-gisu-lo-bun--m-hi-mu",
-      "name": "一、耶稣山园祈祷",
+      "name": "1. La Oración en el Huerto",
       "levels": [
         {
           "tileSize": 256,
@@ -44,14 +44,14 @@ var APP_DATA = {
         {
           "yaw": 0.8315975342972379,
           "pitch": -0.1932127154048935,
-          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 115%;\">耶稣山园祈祷</span><o:p></o:p></p>",
-          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">随后，耶稣同他们来到一个名叫革责玛尼的庄园里，便对门徒说：「你们坐在这里，等我到那边去祈祷。」遂带了伯多禄和载伯德的两个儿子同去，开始忧闷恐怖起来，对他们说：「我的心灵忧闷得要死，你们留在这里同我一起醒寤罢！」他稍微前行，就俯首至地祈祷说：「我父！若是可能，就让这杯离开我罢！但不要照我，而要照你所愿意的。」他来到门徒那里，见他们睡着了，便对伯多禄说：「你们竟不能同我醒寤一个时辰吗？醒寤祈祷罢！免陷于诱惑；心神固然切愿，但肉体却软弱。」他第二次再去祈祷说：「我父！如果这杯不能离去，非要我喝不可，就成就你的意愿罢！」他又回来，见他们仍然睡着，因为他们的眼睛很是沈重。他再离开他们，第三次去祈祷，又说了同样的话。然后回到门徒那里，对他们说：「你们睡下去罢！休息罢！看，时候到了，人子就要被交于罪人手里。起来，我们去罢！看，那出卖我的已来近了。」<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">(玛窦福音 26:36-46)</div>"
+          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 115%;\">La Oración en el Huerto</span><o:p></o:p></p>",
+          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">Cuando Jesús llegó con sus discípulos a una propiedad llamada Getsemaní, les dijo: «Quédense aquí, mientras yo voy allí a orar». Y llevando con él a Pedro y a los dos hijos de Zebedeo, comenzó a entristecerse y a angustiarse. Entonces les dijo: «Mi alma siente una tristeza de muerte. Quédense aquí, velando conmigo». Y adelantándose un poco, cayó con el rostro en tierra, orando así: «Padre mío, si es posible, que pase lejos de mí este cáliz, pero no se haga mi voluntad, sino la tuya». Después volvió junto a sus discípulos y los encontró durmiendo. Jesús dijo a Pedro: «¿Es posible que no hayan podido quedarse despiertos conmigo, ni siquiera una hora? Estén prevenidos y oren para no caer en tentación, porque el espíritu está dispuesto, pero la carne es débil». Se alejó por segunda vez y suplicó: «Padre mío, si no puede pasar este cáliz sin que yo lo beba, que se haga tu voluntad». Al regresar los encontró otra vez durmiendo, porque sus ojos se cerraban de sueño. Nuevamente se alejó de ellos y oró por tercera vez, repitiendo las mismas palabras. Luego volvió junto a sus discípulos y les dijo: «Ahora pueden dormir y descansar: ha llegado la hora en que el Hijo del hombre va a ser entregado en manos de los pecadores. ¡Levántense! ¡Vamos! Ya se acerca el que me va a entregar».<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">(Mateo 26:36–46)</div>"
         }
       ]
     },
     {
       "id": "1-2-c-cha-gisu-chu-nh-n",
-      "name": "二、耶稣受鞭打之刑",
+      "name": "2. La Flagelación de Jesús Atado a la Columna",
       "levels": [
         {
           "tileSize": 256,
@@ -99,14 +99,14 @@ var APP_DATA = {
         {
           "yaw": -0.0021049083788469147,
           "pitch": -0.4432680786781624,
-          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 115%;\">耶稣受鞭打之刑</span><o:p></o:p></p>",
-          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">一到清晨，司祭长、长老及经师，和全体公议会商讨完毕，就把耶稣捆绑了，解送给比拉多。</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">比拉多问他说：「你是犹太人的君王吗？」耶稣回答说：「你说的是。」司祭长控告他许多事；比拉多又问他说：「你看，他们控告你这么多的事，你什么都不回答吗？」耶稣仍没有回答什么，以致比拉多大为惊异。</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">每逢节日，总督惯常给民众释放一个他们所要求的囚犯。当时，有一个名叫巴辣巴的，他是与那些在暴动中杀人的暴徒一同被囚的。群众上去，要求照常给他们办理。比拉多回答他们说：「你们愿意我给你们释放犹太人的君王吗？」他原知道司祭长是由于嫉妒才把耶稣解送来的。但是，司祭长却煽动群众，宁要给他们释放巴辣巴。比拉多又向他们说：「那么，对你们所称的犹太人君王，我可怎么办呢？」他们又喊说：「钉他在十字架上！」比拉多对他们说：「他作了什么恶事？」他们越发喊说：「钉他在十字架上！」比拉多愿意满足群众，就给他们释放了巴辣巴，把耶稣鞭打后，交给他们，钉在十字架上。<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">(马尔谷福音 15:1-15)</div>"
+          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 115%;\">La Flagelación de Jesús Atado a la Columna</span><o:p></o:p></p>",
+          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">En cuanto amaneció, los sumos sacerdotes se reunieron en Consejo con los ancianos, los escribas y todo el Sanedrín. Y después de atar a Jesús, lo llevaron y lo entregaron a Pilato.</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">Este lo interrogó: «¿Tú eres el rey de los judíos?». Jesús le respondió: «Tú lo dices». Los sumos sacerdotes multiplicaban las acusaciones contra él. Pilato lo interrogó nuevamente: «¿No respondes nada? ¡Mira de todo lo que te acusan!». Pero Jesús ya no respondió a nada más, y esto dejó muy admirado a Pilato.</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">En cada Fiesta, Pilato ponía en libertad a un preso, a elección del pueblo. Había en la cárcel uno llamado Barrabás, arrestado con otros revoltosos que habían cometido un homicidio durante la sedición. La multitud subió y comenzó a pedir el indulto acostumbrado. Pilato les dijo: «¿Quieren que les ponga en libertad al rey de los judíos?». El sabía, en efecto, que los sumos sacerdotes lo habían entregado por envidia. Pero los sumos sacerdotes incitaron a la multitud a pedir la libertad de Barrabás. Pilato continuó diciendo: «¿Qué debo hacer, entonces, con el que ustedes llaman rey de los judíos?». Ellos gritaron de nuevo: «¡Crucifícalo!». Pilato les dijo: ¿Qué mal ha hecho? Pero ellos gritaban cada vez más fuerte: ¡Crucifícalo! Pilato, para contentar a la multitud, les puso en libertad a Barrabás; y a Jesús, después de haberlo hecho azotar, lo entregó para que fuera crucificado.<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">(Marcos 15:1-15)</div>"
         }
       ]
     },
     {
       "id": "2-3-c-cha-gisu-chu-i-mo-gai",
-      "name": "三、耶稣受茨冠之苦辱",
+      "name": "3. La Coronación de Espinas",
       "levels": [
         {
           "tileSize": 256,
@@ -154,14 +154,14 @@ var APP_DATA = {
         {
           "yaw": -0.7943040273107442,
           "pitch": -0.21542148670605954,
-          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 115%;\">耶稣受茨冠之苦辱</span><o:p></o:p></p>",
-          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">兵士把耶稣带到庭院里面，即总督府内，把全队叫齐，给耶稣穿上紫红袍，编了一个茨冠给他戴上，开始向他致敬说：「犹太人的君王，万岁！」然后用一根芦苇敲他的头，向他吐唾沫，屈膝朝拜他。他们戏弄了耶稣之后，就给他脱去紫红袍，给他穿上他自己的衣服，然后带他出去，把他钉在十字架上。<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">(马尔谷福音 15:16-20)</div>"
+          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 115%;\">La Coronación de Espinas</span><o:p></o:p></p>",
+          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">Los soldados lo llevaron dentro del palacio, al pretorio, y convocaron a toda la guardia. lo vistieron con un manto de púrpura, hicieron una corona de espinas y se la colocaron. Y comenzaron a saludarlo: «¡Salud, rey de los judíos!». Y le golpeaban la cabeza con una caña, le escupían y, doblando la rodilla, le rendían homenaje. Después de haberse burlado de él, le quitaron el manto de púrpura y le pusieron de nuevo sus vestiduras. Luego lo hicieron salir para crucificarlo.<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">(Marcos 15:16–20)</div>"
         }
       ]
     },
     {
       "id": "3-4-c-cha-gisu-vc-cy-thnh-gi",
-      "name": "四、耶稣背十字架上山",
+      "name": "4. Jesús Con la Cruz a Cuestas Camino del Calvario",
       "levels": [
         {
           "tileSize": 256,
@@ -209,14 +209,14 @@ var APP_DATA = {
         {
           "yaw": 0.66061327614063,
           "pitch": -0.6363281998126844,
-          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 115%;\">耶稣背十字架上山</span><o:p></o:p></p>",
-          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">他们把耶稣带走的时候，就抓住一个从田间来的基勒乃人西满，把十字架放在他肩上，叫他在耶稣后面背着。有许多人民及妇女跟随着耶稣，妇女搥胸痛哭他。耶稣转身向她们说：「耶路撒冷女子！你们不要哭我，但应哭你们自己及你们的子女，因为日子将到，那时，人要说：那荒胎的，那没有生产过的胎，和没有哺养过的乳，是有福的。那时，人要开始对高山说：倒在我们身上罢！对丘陵说：盖起我们来罢！如果对于青绿的树木，他们还这样做，对于枯槁的树木，又将怎样呢？」<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">(路加福音 23:26-31)</div>"
+          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 115%;\">Jesús Con la Cruz a Cuestas Camino del Calvario</span><o:p></o:p></p>",
+          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">Cuando lo llevaban, detuvieron a un tal Simón de Cirene, que volvía del campo, y lo cargaron con la cruz, para que la llevara detrás de Jesús. Lo seguían muchos del pueblo y un buen número de mujeres, que se golpeaban el pecho y se lamentaban por él. Pero Jesús, volviéndose hacia ellas, les dijo: «¡Hijas de Jerusalén!, no lloren por mí; lloren más bien por ustedes y por sus hijos. Porque se acerca el tiempo en que se dirá: "¡Felices las estériles, felices los senos que no concibieron y los pechos que no amamantaron!" Entonces se dirá a las montañas: "¡Caigan sobre nosotros!", y a los cerros: "¡Sepúltennos!" Porque si así tratan a la leña verde, ¿qué será de la leña seca?».<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">(Lucas 23:26–31)</div>"
         }
       ]
     },
     {
       "id": "4-5-c-cha-gisu-chu-cht-trn-cy-thnh-gi",
-      "name": "五、耶稣死在十字架上",
+      "name": "5. La Crucifixión y Muerte de Jesús",
       "levels": [
         {
           "tileSize": 256,
@@ -258,8 +258,8 @@ var APP_DATA = {
         {
           "yaw": 0.4895233345042449,
           "pitch": -0.6379339964485311,
-          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 115%;\">耶稣死在十字架上</span><o:p></o:p></p>",
-          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">于是比拉多把耶稣交给他们去钉死。他们就把耶稣带去了。</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">耶稣自己背着十字架出来，到了一个名叫「髑髅」的地方，希伯来话叫「哥耳哥达」，他们就在那里把他钉在十字架上，同他一起另有两个人：一个在这边，一个在那边，耶稣在中间。比拉多写了个牌子，放在十字架上端，写的是：「纳匝肋人耶稣，犹太人的君王。」这牌子有许多犹太人唸了，因为耶稣被钉在十字架上的地方离城很近，字是用希伯来、罗马和希腊文写的。于是犹太人的司祭长就对比拉多说：「不要写犹太人的君王，该写他自己说：我是犹太人的君王。」比拉多答复说：「我写了，就写了。」</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">兵士将耶稣钉在十字架上后，拿了他的衣服，分成四分，每人一分；又拿了长衣，因那长衣是无缝的，由上到下浑然织成，所以他们彼此说：「我们不要把它撕开，我们掷骰，看是谁的。」这就应验了经上的话：「他们瓜分了我的衣服，为我的长衣，他们拈阄。」士兵果然这样作了。</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">在耶稣的十字架傍，站着他的母亲和他母亲的姊妹，还有克罗帕的妻子玛利亚和玛利亚玛达肋纳。耶稣看见母亲，又看见他所爱的门徒站在旁边，就对母亲说：「女人，看，你的儿子！」然后，又对那门徒说：「看，你的母亲！」就从那时起，那门徒把她接到自己家里。</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">此后，耶稣因知道一切事都完成了，为应验经上的话，遂说：「我渴。」有一个盛满了醋的器皿放在那里，有人便将海绵浸满了醋，绑在长枪上，送到他的口边。耶稣一尝了那醋，便说：「完成了。」就低下头，交付了灵魂。<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">(若望福音 19:16-30)</div>"
+          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 115%;\">La Crucifixión y Muerte de Jesús</span><o:p></o:p></p>",
+          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">Entonces Pilato se lo entregó para que lo crucifiquen, y ellos se lo llevaron.</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">Jesús, cargando sobre sí la cruz, salió de la ciudad para dirigirse al lugar llamado «del Cráneo», en hebreo «Gólgota». Allí lo crucificaron; y con él a otros dos, uno a cada lado y Jesús en el medio. Pilato redactó una inscripción que decía: "Jesús el Nazareno, rey de los judíos", y la hizo poner sobre la cruz. Muchos judíos leyeron esta inscripción, porque el lugar donde Jesús fue crucificado quedaba cerca de la ciudad y la inscripción estaba en hebreo, latín y griego. Los sumos sacerdotes de los judíos dijeron a Pilato: «No escribas: "El rey de los judíos". sino: "Este ha dicho: Yo soy el rey de los judíos"». Pilato respondió: «Lo escrito, escrito está».</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">Después que los soldados crucificaron a Jesús, tomaron sus vestiduras y las dividieron en cuatro partes, una para cada uno. Tomaron también la túnica, y como no tenía costura, porque estaba hecha de una sola pieza de arriba abajo, se dijeron entre sí: «No la rompamos. Vamos a sortearla, para ver a quién le toca.» Así se cumplió la Escritura que dice: Se repartieron mis vestiduras y sortearon mi túnica. Esto fue lo que hicieron los soldados.</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">Junto a la cruz de Jesús, estaba su madre y la hermana de su madre, María, mujer de Cleofás, y María Magdalena. Al ver a la madre y cerca de ella al discípulo a quien el amaba, Jesús le dijo: «Mujer, aquí tienes a tu hijo». Luego dijo al discípulo: «Aquí tienes a tu madre». Y desde aquel momento, el discípulo la recibió en su casa.</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">Después, sabiendo que ya todo estaba cumplido, y para que la Escritura se cumpliera hasta el final, Jesús dijo: Tengo sed. Había allí un recipiente lleno de vinagre; empaparon en él una esponja, la ataron a una rama de hisopo y se la acercaron a la boca. Después de beber el vinagre, dijo Jesús: «Todo se ha cumplido». E inclinando la cabeza, entregó su espíritu.<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">(Juan 19:16–30)</div>"
         }
       ]
     }
